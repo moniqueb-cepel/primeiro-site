@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usados do Bem - Venda Itens Usados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Usados do Bem</h1>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Bem-vindo ao Usados do Bem</h2>
+            <p>Encontre roupas, sapatos, acessórios e muito mais por preços incríveis!</p>
+            <p>Venda de itens usados de qualidade com segurança e confiança.</p>
+            <button>Comece a Explorar</button>
+        </section>
+
+        <section id="categorias">
+            <h2>Categorias de Produtos</h2>
+            <ul>
+                <li>
+                    <img src="img/roupas.jpg" alt="Roupas usadas" width="220" height="140">
+                    <h3>Roupas</h3>
+                    <p>Camisetas, camisas, calças, jaquetas e outros</p>
+                </li>
+                <li>
+                    <img src="img/sapatos.jpg" alt="Sapatos usados" width="220" height="140">
+                    <h3>Sapatos</h3>
+                    <p>Tênis, sapatos social, sandálias e botas</p>
+                </li>
+                <li>
+                    <img src="img/acessorios.jpg" alt="Acessórios usados" width="220" height="140">
+                    <h3>Acessórios</h3>
+                    <p>Bolsas, cintos, chapéus, óculos e joias</p>
+                </li>
+                <!-- <li>
+                    <img src="img/eletronicos.jpg" alt="Eletrônicos usados" width="220" height="140">
+                    <h3>Eletrônicos</h3>
+                    <p>Celulares, fones, carregadores e outros dispositivos</p>
+                </li>
+                <li>
+                    <img src="img/casa.jpg" alt="Casa e decoração usada" width="220" height="140">
+                    <h3>Casa e Decoração</h3>
+                    <p>Móveis, quadros, luminárias e itens de decoração</p>
+                </li>
+                <li>
+                    <img src="img/livros.jpg" alt="Livros e mídia usados" width="220" height="140">
+                    <h3>Livros e Mídia</h3>
+                    <p>Livros, CDs, DVDs e revistas</p>
+                </li> -->
+            </ul>
+        </section>
+
+        <section id="produtos">
+            <h2>Produtos em Destaque</h2>
+            <article>
+                <h3>Camiseta Preta Premium</h3>
+                <p>Marca conhecida, excelente condição. Tamanho M.</p>
+                <p><strong>Preço: R$ 25,00</strong></p>
+                <p>Vendedor: João Silva</p>
+                <button>Ver Detalhes</button>
+            </article>
+
+            <article>
+                <h3>Tênis Azul Esportivo</h3>
+                <p>Sapato esportivo pouco usado, modelo clássico. Tamanho 42.</p>
+                <p><strong>Preço: R$ 80,00</strong></p>
+                <p>Vendedor: Maria Santos</p>
+                <button>Ver Detalhes</button>
+            </article>
+
+            <article>
+                <h3>Jaqueta de Couro Marrom</h3>
+                <p>Jaqueta clássica em couro, muito bem conservada. Tamanho G.</p>
+                <p><strong>Preço: R$ 150,00</strong></p>
+                <p>Vendedor: Carlos Mendes</p>
+                <button>Ver Detalhes</button>
+            </article>
+
+            <article>
+                <h3>Bolsa de Couro Preta</h3>
+                <p>Bolsa elegante para uso diário, marcas de uso leve.</p>
+                <p><strong>Preço: R$ 120,00</strong></p>
+                <p>Vendedor: Patricia Lima</p>
+                <button>Ver Detalhes</button>
+            </article>
+
+            <article>
+                <h3>Calça Jeans Skinny</h3>
+                <p>Calça jeans de marca, modelo skinny. Tamanho 38.</p>
+                <p><strong>Preço: R$ 35,00</strong></p>
+                <p>Vendedor: Ana Costa</p>
+                <button>Ver Detalhes</button>
+            </article>
+
+            <article>
+                <h3>Cinto Marrom Couro</h3>
+                <p>Cinto clássico em couro genuíno, em perfeito estado.</p>
+                <p><strong>Preço: R$ 40,00</strong></p>
+                <p>Vendedor: Roberto Dias</p>
+                <button>Ver Detalhes</button>
+            </article>
+        </section>
+
+        <section id="busca">
+            <h2>Buscar Produtos</h2>
+            <form>
+                <input type="text" placeholder="Digite o que está procurando..." required>
+                <select>
+                    <option value="">Selecione uma categoria</option>
+                    <option value="roupas">Roupas</option>
+                    <option value="sapatos">Sapatos</option>
+                    <option value="acessorios">Acessórios</option>
+                    <option value="eletronicos">Eletrônicos</option>
+                    <option value="casa">Casa</option>
+                    <option value="livros">Livros</option>
+                </select>
+                <input type="number" placeholder="Preço mínimo" min="0">
+                <input type="number" placeholder="Preço máximo" min="0">
+                <button type="submit">Buscar</button>
+            </form>
+        </section>
+
+        <!-- <section id="newsletter">
+            <h2>Fique Atualizado</h2>
+            <p>Receba ofertas exclusivas e novos produtos em seu email</p>
+            <form>
+                <input type="email" placeholder="Digite seu email" required>
+                <button type="submit">Inscrever</button>
+            </form>
+        </section> -->
+
+        <!-- <section id="vender">
+            <h2>Quer Vender?</h2>
+            <p>Publique seus itens usados gratuitamente no Usados do Bem</p>
+            <p>Processo simples: tire fotos, descreva o produto e comece a vender!</p>
+            <button>Publique um Anúncio</button>
+        </section> -->
+    </main>
+
+    <footer>
+        <section id="contato">
+            <h3>Contato</h3>
+            <p>Email: contato@usadosbem.com</p>
+            <p>Telefone: (11) 9999-9999</p>
+            <p>Endereço: São Paulo, SP</p>
+        </section>
+
+        <section>
+            <h3>Sobre Nós</h3>
+            <p>Usados do Bem é uma plataforma confiável para compra e venda de itens usados.</p>
+            <p>Nossa missão é promover o consumo sustentável e dar novas oportunidades aos objetos.</p>
+        </section>
+
+        <section>
+            <h3>Links Úteis</h3>
+            <ul>
+                <li><a href="#">Termos de Serviço</a></li>
+                <li><a href="#">Política de Privacidade</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Segurança</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Redes Sociais</h3>
+            <ul>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">TikTok</a></li>
+            </ul>
+        </section>
+
+        <p>&copy; 2026 Usados do Bem. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
